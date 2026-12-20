@@ -1,0 +1,17 @@
+# macOS metadata
+.DS_Store
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# JavaScript and Rust build output
+node_modules/
+dist/
+target/
+
+# Editor and diagnostic files
+.vscode/
+.idea/
+*.log
